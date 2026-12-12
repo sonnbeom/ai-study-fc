@@ -15,4 +15,7 @@ display_text = Text()
 with Live(display_text, refresh_per_second=10) as live:
     for ch in msg:
      display_text.append(ch, style="bold green")
-time.sleep(0.2)
+time.sleep(0.2)#
+
+
+
